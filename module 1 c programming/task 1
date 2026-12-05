@@ -103,7 +103,7 @@ int main() {
     scanf("enter T=%d\n,&T");
     int s=(P*R*T)/100;
     printf("simple interest:%d",s);
-    
+    ras
 
 
 
