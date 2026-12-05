@@ -103,8 +103,40 @@ int main() {
     scanf("enter T=%d\n,&T");
     int s=(P*R*T)/100;
     printf("simple interest:%d",s);
-    ras
 
+
+    //10 total and percentage
+
+    /*int s1,s2,s3,s4,s5;
+    printf("enter s1:");
+    scanf("%d",&s1);
+    printf("enter s2:");
+    scanf("%d",&s2);
+    printf("enter s3:");
+    scanf("%d",&s3);
+    printf("enter s4:");
+    scanf("%d",&s4);
+    printf("enter s5:");
+    scanf("%d",&s5);
+    int t=(s1+s2+s3+s4+s5);
+    printf("total=%d\n",t);
+    printf("percentage=%d",(t/500)*100);*/
+
+
+    //11 assignment operators
+    
+    /*printf("assignment operators\n");
+    int a=4;
+    printf("%d\n",a);
+    a+=3;
+    printf("%d\n",a);
+    a-=2;
+    printf("%d\n",a);
+    a*=6;
+    printf("%d\n",a);
+    a/=8;
+    printf("%d\n",a);
+    a%=1;
 
 
 
