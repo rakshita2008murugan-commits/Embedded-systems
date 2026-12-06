@@ -1,0 +1,111 @@
+// Online C compiler (editor)
+// Write and run C online using this editor.
+
+#include <stdio.h>
+
+int main() {
+
+   //task 2
+   //1 voting
+  /*int age;
+  printf("enter age:");
+    scanf("%d",&age);
+    if (age>=18)
+        printf("you are eligible for voting");
+    else
+        printf("you are not eligible for voting");*/
+
+
+    //2 positive or negative
+    /*int b;
+    printf("Enter Number:");
+    scanf("%d",&b);
+    if(b>0)
+        printf("The number is positive");
+    else if(b<0)
+        printf("The number is negative");
+    else
+        printf("invalid");*/
+
+
+    //3 
+    /*int marks;
+    printf("Enter marks:");
+    scanf("%d",&marks);
+    printf("%s",(marks<25)?"fail":"pass");*/
+
+
+    //4 
+    /*int amount;
+    printf("balance amount:");
+    scanf("%d",&amount);
+    if(amount<=25){
+    printf("amount is available");}
+    else{
+    printf("amount is not available");}*/
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    return 0;
+}
