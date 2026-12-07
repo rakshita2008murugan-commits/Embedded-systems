@@ -44,7 +44,80 @@ int main() {
     else{
     printf("amount is not available");}*/
 
-    
+    //5 
+    /*int amount;
+    printf("Enter amount:");
+    scanf("%d",&amount);
+    if(amount>5000){
+    printf("you are eligible for discount");}
+    else{
+        printf("yo are not eligible for the discount");
+    }*/
+
+
+    //6
+    /*int age;
+    printf("Enter your age:");
+    scanf("%d",&age);
+    if(age<0)
+        printf("invalid age");
+    else if(age>=18)
+        printf("you are eligible for driving licence");
+    else
+    printf("you are not eligible for driving licence");*/
+
+
+    //7 
+    /*int num;
+    printf("Enter number:");
+    scanf("%d",&num);
+    if(num%2==0)
+    {
+        printf("it is an even number");
+    }
+    else
+    {
+        printf("it is an odd number");
+    }*/
+
+
+    //8
+    /*int a;
+    int b;
+    printf("Enter a:");
+    scanf("%d",&a);
+    printf("Enter b:");
+    scanf("%d",&b);
+    printf("before swaping:a=%d,b=%d\n");
+    a=a+b;
+    b=a-b;
+    a=a-b;
+    printf("after swaping:a=%d,b=%d");*/
+
+
+    //9
+    /*int age;
+    printf("Enter your age:");
+    scanf("%d",&age);
+    if(age>=18){
+        printf("you meet the minimum age requirement");
+    }
+    else
+    {
+        printf("you do not meet minimum age requirement");
+    }*/
+
+
+    //10 
+    /*int a;
+    int b;
+    printf("Enter a:");
+    scanf("%d",&a);
+    printf("Enter b:");
+    scanf("%d",&b);
+    printf("%d\n",a&b);
+    printf("%d\n",a|b);
+    printf("%d\n",a^b);*/
     
 
 
